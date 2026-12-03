@@ -2,7 +2,7 @@
 
 **Among the first 1,000 terms, only 3003 is triangular.** The question for larger indices remains unresolved here. This repository contains a computational verification and a research draft for independent review.
 
-[Research notes in Chinese](research-notes-zh.pdf) · [999 certificates](certificates.tsv) · [Python verifier](verify.py) · [中文说明](#中文说明)
+[English research notes (PDF)](research-notes-en.pdf) · [中文证明稿 (PDF)](research-notes-zh.pdf) · [999 certificates](certificates.tsv) · [Python verifier](verify.py) · [中文说明](#中文说明)
 
 ## The question
 
@@ -50,7 +50,7 @@ Verified all 999 certificates. Only index 1 is triangular among indices 1 to 100
 
 ## What needs review
 
-Pages 2–6 of the [draft](research-notes-zh.pdf) present an argument that any fixed finite set of primes, even with arbitrary powers and products, rules out a proportion of terms tending to zero by square-residue tests. Page 7 gives a conditional exclusion criterion for 13 index classes modulo 102. It requires $F_{2i+2}^2-5$ to be prime. The code checks the classes and examples. The general arguments require separate mathematical review.
+Pages 2–6 of the [English draft](research-notes-en.pdf) present an argument that any fixed finite set of primes, even with arbitrary powers and products, rules out a proportion of terms tending to zero by square-residue tests. Page 7 gives a conditional exclusion criterion for 13 index classes modulo 102. It requires $F_{2i+2}^2-5$ to be prime. The code checks the classes and examples. The general arguments require separate mathematical review.
 
 OpenAI Codex generated the initial mathematical arguments, draft and verification code. The results have not undergone independent peer review. No claim of priority is made. Reports of errors, relevant prior work and independent computations are welcome. Please give a page and formula, or the index and prime for a computational discrepancy.
 
@@ -58,7 +58,7 @@ OpenAI Codex generated the initial mathematical arguments, draft and verificatio
 
 第一项 $3003=1+2+\cdots+77$ 是三角数。第 2 至 1000 项都有可复算的排除证据。更大下标的情形仍待研究。
 
-- [中文证明稿](research-notes-zh.pdf)第 1 页讲逐项核验，第 2 至 6 页讨论固定素数检验的局限，第 7 页给出带素性条件的判据。
+- [英文证明稿](research-notes-en.pdf)与[中文证明稿](research-notes-zh.pdf)的章节逐页对应。第 1 页讲逐项核验，第 2 至 6 页讨论固定素数检验的局限，第 7 页给出带素性条件的判据。
 - [逐项证据表](certificates.tsv)依次列出下标、素数、组合数的余数和该组合数乘 8 再加 1 的余数。请用纯文本方式打开，避免超长整数被截断。
 - 下载仓库后，在项目文件夹中按上面的命令安装依赖。运行 `python verify.py --quick` 可抽查 9 项，运行 `python verify.py` 可核验全部 999 条证据。
 
